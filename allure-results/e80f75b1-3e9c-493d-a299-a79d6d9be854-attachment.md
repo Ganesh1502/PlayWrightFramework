@@ -1,0 +1,1331 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - link "CarWale" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - img "CarWale" [ref=e9]
+      - navigation [ref=e10]:
+        - list [ref=e11]:
+          - listitem [ref=e12]:
+            - generic [ref=e13] [cursor=pointer]: NEW CARS
+          - listitem [ref=e14]:
+            - generic [ref=e15] [cursor=pointer]: USED CARS
+          - listitem [ref=e16]:
+            - generic [ref=e17] [cursor=pointer]: REVIEWS & NEWS
+      - generic [ref=e18]:
+        - generic "Search" [ref=e19] [cursor=pointer]:
+          - generic [ref=e23]:
+            - textbox "Input field" [ref=e24]:
+              - /placeholder: Search
+            - img [ref=e26]
+        - generic "Location" [ref=e28] [cursor=pointer]:
+          - img [ref=e30]
+        - img [ref=e34]
+        - img [ref=e37] [cursor=pointer]
+  - generic [ref=e39]:
+    - generic [ref=e40]:
+      - button [ref=e49] [cursor=pointer]
+      - generic [ref=e50]:
+        - generic [ref=e51]:
+          - heading "Find Your Right Car" [level=1] [ref=e52]
+          - generic [ref=e54]:
+            - generic [ref=e55]: Select City
+            - img [ref=e56]
+        - generic [ref=e58]:
+          - generic [ref=e62]:
+            - generic:
+              - generic: Type to select car name, e.g. Citroen Aircross X
+              - text: Type model name, e.g, Used Alto
+            - switch "New Used" [checked] [ref=e65]:
+              - generic [ref=e66] [cursor=pointer]: New
+              - generic [ref=e68] [cursor=pointer]: Used
+            - textbox "Input field" [ref=e69]
+            - group "Type to select car name, e.g. Citroen Aircross X Type model name, e.g, Used Alto"
+            - img [ref=e71]
+          - generic [ref=e73]:
+            - button "Budget" [ref=e75] [cursor=pointer]:
+              - img [ref=e77]
+              - generic [ref=e79]: Budget
+            - button "Body Type" [ref=e81] [cursor=pointer]:
+              - img [ref=e83]
+              - generic [ref=e85]: Body Type
+            - button "Fuel Type" [ref=e87] [cursor=pointer]:
+              - img [ref=e89]
+              - generic [ref=e91]: Fuel Type
+            - button "Transmission" [ref=e93] [cursor=pointer]:
+              - img [ref=e95]
+              - generic [ref=e97]: Transmission
+            - button "All Filters" [ref=e99] [cursor=pointer]:
+              - img [ref=e101]
+              - generic [ref=e103]: All Filters
+          - generic:
+            - generic [ref=e104]: Buy Used Cars in
+            - list [ref=e108]:
+              - listitem [ref=e109]:
+                - generic [ref=e112] [cursor=pointer]: Mumbai
+              - listitem [ref=e113]:
+                - generic [ref=e116] [cursor=pointer]: Bangalore
+              - listitem [ref=e117]:
+                - generic [ref=e120] [cursor=pointer]: Delhi
+              - listitem [ref=e121]:
+                - generic [ref=e124] [cursor=pointer]: Pune
+              - listitem [ref=e125]:
+                - generic [ref=e128] [cursor=pointer]: Navi Mumbai
+            - generic [ref=e129]:
+              - paragraph:
+                - generic [ref=e130]:
+                  - link "Sell Car" [ref=e131] [cursor=pointer]:
+                    - /url: /used/sell-car/?originId=8
+                  - text: "|"
+                  - link "Check Car Valuation" [ref=e132] [cursor=pointer]:
+                    - /url: /used/carvaluation/
+    - generic [ref=e134]:
+      - generic [ref=e135]:
+        - img [ref=e136]
+        - generic [ref=e137]: Trending Cars
+      - generic [ref=e138]:
+        - generic [ref=e139]:
+          - generic [ref=e142]:
+            - img "Volkswagen Taigun" [ref=e144]
+            - link "Taigun" [ref=e145] [cursor=pointer]:
+              - /url: /volkswagen-cars/taigun/
+              - generic [ref=e146]: Taigun
+            - paragraph [ref=e147]: Ad
+          - generic [ref=e150]:
+            - img "Mahindra Thar" [ref=e152]
+            - link "Thar" [ref=e153] [cursor=pointer]:
+              - /url: /mahindra-cars/thar/
+              - generic [ref=e154]: Thar
+          - generic [ref=e157]:
+            - img "Hyundai Creta" [ref=e159]
+            - link "Creta" [ref=e160] [cursor=pointer]:
+              - /url: /hyundai-cars/creta/
+              - generic [ref=e161]: Creta
+          - generic [ref=e164]:
+            - img "Maruti Suzuki Victoris" [ref=e166]
+            - link "Victoris" [ref=e167] [cursor=pointer]:
+              - /url: /maruti-suzuki-cars/victoris/
+              - generic [ref=e168]: Victoris
+          - generic [ref=e171]:
+            - img "Mahindra Scorpio N" [ref=e173]
+            - link "Scorpio N" [ref=e174] [cursor=pointer]:
+              - /url: /mahindra-cars/scorpio-n/
+              - generic [ref=e175]: Scorpio N
+          - generic [ref=e178]:
+            - img "Toyota Urban Cruiser Hyryder" [ref=e180]
+            - link "Urban Cruiser Hyryder" [ref=e181] [cursor=pointer]:
+              - /url: /toyota-cars/hyryder/
+              - generic [ref=e182]: Urban Cruiser Hyryder
+          - generic [ref=e185]:
+            - img "Mahindra XUV700" [ref=e187]
+            - link "XUV700" [ref=e188] [cursor=pointer]:
+              - /url: /mahindra-cars/xuv700/
+              - generic [ref=e189]: XUV700
+          - generic [ref=e192]:
+            - img "Mahindra Thar Roxx" [ref=e194]
+            - link "Thar Roxx" [ref=e195] [cursor=pointer]:
+              - /url: /mahindra-cars/thar-roxx/
+              - generic [ref=e196]: Thar Roxx
+          - generic [ref=e199]:
+            - img "Land Rover Defender" [ref=e201]
+            - link "Defender" [ref=e202] [cursor=pointer]:
+              - /url: /land-rover-cars/defender/
+              - generic [ref=e203]: Defender
+          - generic [ref=e206]:
+            - img "Mahindra BE 6" [ref=e208]
+            - link "BE 6" [ref=e209] [cursor=pointer]:
+              - /url: /mahindra-cars/be-6/
+              - generic [ref=e210]: BE 6
+          - link "Car Icon Explore New Cars" [ref=e212] [cursor=pointer]:
+            - /url: /new-cars/
+            - generic [ref=e213]:
+              - img "Car Icon" [ref=e215]
+              - generic [ref=e216]: Explore New
+              - generic [ref=e217]:
+                - generic [ref=e218]: Cars
+                - img [ref=e219]
+        - img [ref=e221] [cursor=pointer]
+    - generic [ref=e222]:
+      - generic [ref=e223]:
+        - heading "Cars by Budget" [level=2] [ref=e225]
+        - generic [ref=e227]:
+          - list [ref=e230]:
+            - listitem [ref=e231]:
+              - generic [ref=e234] [cursor=pointer]: Cars Under 10 Lakh
+            - listitem [ref=e236]:
+              - generic [ref=e239] [cursor=pointer]: 10 - 20 Lakh
+            - listitem [ref=e240]:
+              - generic [ref=e243] [cursor=pointer]: 20 - 30 Lakh
+            - listitem [ref=e244]:
+              - generic [ref=e247] [cursor=pointer]: Luxury Cars
+          - generic [ref=e250]:
+            - generic [ref=e251]:
+              - generic [ref=e254]:
+                - generic [ref=e260]:
+                  - generic "Mahindra Bolero" [ref=e261]:
+                    - img "Mahindra Bolero" [ref=e263]
+                  - generic [ref=e264]:
+                    - link "Mahindra Bolero" [ref=e265] [cursor=pointer]:
+                      - /url: /mahindra-cars/bolero/
+                      - generic [ref=e266]: Mahindra Bolero
+                    - generic [ref=e268]: Rs. 7.99 - 9.69 Lakh
+                    - generic "View Price Breakup" [ref=e270] [cursor=pointer]
+                - generic [ref=e276]:
+                  - generic "Tata Nexon" [ref=e277]:
+                    - img "Tata Nexon" [ref=e279]
+                  - generic [ref=e280]:
+                    - link "Tata Nexon" [ref=e281] [cursor=pointer]:
+                      - /url: /tata-cars/nexon/
+                      - generic [ref=e282]: Tata Nexon
+                    - generic [ref=e284]: Rs. 7.32 - 14.15 Lakh
+                    - generic "View Price Breakup" [ref=e286] [cursor=pointer]
+                - generic [ref=e292]:
+                  - generic "Mahindra XUV 3XO" [ref=e293]:
+                    - img "Mahindra XUV 3XO" [ref=e295]
+                  - generic [ref=e296]:
+                    - link "Mahindra XUV 3XO" [ref=e297] [cursor=pointer]:
+                      - /url: /mahindra-cars/xuv-3xo/
+                      - generic [ref=e298]: Mahindra XUV 3XO
+                    - generic [ref=e300]: Rs. 7.28 - 14.40 Lakh
+                    - generic "View Price Breakup" [ref=e302] [cursor=pointer]
+                - generic [ref=e308]:
+                  - generic "Tata Punch" [ref=e309]:
+                    - img "Tata Punch" [ref=e311]
+                  - generic [ref=e312]:
+                    - link "Tata Punch" [ref=e313] [cursor=pointer]:
+                      - /url: /tata-cars/punch/
+                      - generic [ref=e314]: Tata Punch
+                    - generic [ref=e316]: Rs. 5.50 - 9.30 Lakh
+                    - generic "View Price Breakup" [ref=e318] [cursor=pointer]
+                - generic [ref=e324]:
+                  - generic "Maruti Suzuki Swift" [ref=e325]:
+                    - img "Maruti Suzuki Swift" [ref=e327]
+                  - generic [ref=e328]:
+                    - link "Maruti Swift" [ref=e329] [cursor=pointer]:
+                      - /url: /maruti-suzuki-cars/swift/
+                      - generic [ref=e330]: Maruti Swift
+                    - generic [ref=e332]: Rs. 5.79 - 8.80 Lakh
+                    - generic "View Price Breakup" [ref=e334] [cursor=pointer]
+                - generic [ref=e340]:
+                  - generic "Skoda Kylaq" [ref=e341]:
+                    - img "Skoda Kylaq" [ref=e343]
+                  - generic [ref=e344]:
+                    - link "Skoda Kylaq" [ref=e345] [cursor=pointer]:
+                      - /url: /skoda-cars/kylaq/
+                      - generic [ref=e346]: Skoda Kylaq
+                    - generic [ref=e348]: Rs. 7.55 - 12.80 Lakh
+                    - generic "View Price Breakup" [ref=e350] [cursor=pointer]
+                - generic [ref=e356]:
+                  - generic "Maruti Suzuki Fronx" [ref=e357]:
+                    - img "Maruti Suzuki Fronx" [ref=e359]
+                  - generic [ref=e360]:
+                    - link "Maruti Fronx" [ref=e361] [cursor=pointer]:
+                      - /url: /maruti-suzuki-cars/fronx/
+                      - generic [ref=e362]: Maruti Fronx
+                    - generic [ref=e364]: Rs. 6.85 - 11.98 Lakh
+                    - generic "View Price Breakup" [ref=e366] [cursor=pointer]
+                - generic [ref=e372]:
+                  - generic "Hyundai Venue" [ref=e373]:
+                    - img "Hyundai Venue" [ref=e375]
+                  - generic [ref=e376]:
+                    - link "Hyundai Venue" [ref=e377] [cursor=pointer]:
+                      - /url: /hyundai-cars/venue/
+                      - generic [ref=e378]: Hyundai Venue
+                    - generic [ref=e380]: Rs. 7.26 - 12.46 Lakh
+                    - generic "View Price Breakup" [ref=e382] [cursor=pointer]
+                - generic [ref=e388]:
+                  - generic "Maruti Suzuki Baleno" [ref=e389]:
+                    - img "Maruti Suzuki Baleno" [ref=e391]
+                  - generic [ref=e392]:
+                    - link "Maruti Baleno" [ref=e393] [cursor=pointer]:
+                      - /url: /maruti-suzuki-cars/baleno/
+                      - generic [ref=e394]: Maruti Baleno
+                    - generic [ref=e396]: Rs. 5.99 - 9.10 Lakh
+                    - generic "View Price Breakup" [ref=e398] [cursor=pointer]
+              - img [ref=e400] [cursor=pointer]
+            - generic [ref=e402]:
+              - text: Showing Avg. Ex-Showroom Price, Select City
+              - img [ref=e404] [cursor=pointer]
+            - button "All Cars Under 10 Lakh" [ref=e407] [cursor=pointer]:
+              - generic [ref=e408]: All Cars Under 10 Lakh
+              - img [ref=e409]
+      - generic [ref=e410]:
+        - heading "Get Offers on Popular Cars" [level=2] [ref=e412]
+        - generic [ref=e415]:
+          - generic [ref=e418]:
+            - generic [ref=e424]:
+              - generic "Jeep Compass" [ref=e425]:
+                - img "Jeep Compass" [ref=e427]
+              - generic [ref=e428]:
+                - link "Jeep Compass" [ref=e429] [cursor=pointer]:
+                  - /url: /jeep-cars/compass/
+                  - generic [ref=e430]: Jeep Compass
+                - generic [ref=e432]:
+                  - text: Rs. 17.73 Lakh
+                  - generic [ref=e433]: onwards
+                - link "Check On Road Price" [ref=e434] [cursor=pointer]:
+                  - /url: /jeep-cars/compass/price-in-mumbai/
+            - generic [ref=e440]:
+              - generic "Toyota Glanza" [ref=e441]:
+                - img "Toyota Glanza" [ref=e443]
+              - generic [ref=e444]:
+                - link "Toyota Glanza" [ref=e445] [cursor=pointer]:
+                  - /url: /toyota-cars/glanza/
+                  - generic [ref=e446]: Toyota Glanza
+                - generic [ref=e448]:
+                  - text: Rs. 6.39 Lakh
+                  - generic [ref=e449]: onwards
+                - link "Check On Road Price" [ref=e450] [cursor=pointer]:
+                  - /url: /toyota-cars/glanza/price-in-mumbai/
+            - generic [ref=e456]:
+              - generic "Nissan Magnite" [ref=e457]:
+                - img "Nissan Magnite" [ref=e459]
+              - generic [ref=e460]:
+                - link "Nissan Magnite" [ref=e461] [cursor=pointer]:
+                  - /url: /nissan-cars/magnite/
+                  - generic [ref=e462]: Nissan Magnite
+                - generic [ref=e464]:
+                  - text: Rs. 5.62 Lakh
+                  - generic [ref=e465]: onwards
+                - link "Check On Road Price" [ref=e466] [cursor=pointer]:
+                  - /url: /nissan-cars/magnite/price-in-mumbai/
+            - generic [ref=e472]:
+              - generic "Honda City" [ref=e473]:
+                - img "Honda City" [ref=e475]
+              - generic [ref=e476]:
+                - link "Honda City" [ref=e477] [cursor=pointer]:
+                  - /url: /honda-cars/city/
+                  - generic [ref=e478]: Honda City
+                - generic [ref=e480]:
+                  - text: Rs. 12.00 Lakh
+                  - generic [ref=e481]: onwards
+                - link "Check On Road Price" [ref=e482] [cursor=pointer]:
+                  - /url: /honda-cars/city/price-in-mumbai/
+            - generic [ref=e488]:
+              - generic "Skoda Slavia" [ref=e489]:
+                - img "Skoda Slavia" [ref=e491]
+              - generic [ref=e492]:
+                - link "Skoda Slavia" [ref=e493] [cursor=pointer]:
+                  - /url: /skoda-cars/slavia/
+                  - generic [ref=e494]: Skoda Slavia
+                - generic [ref=e496]:
+                  - text: Rs. 10.00 Lakh
+                  - generic [ref=e497]: onwards
+                - link "Check On Road Price" [ref=e498] [cursor=pointer]:
+                  - /url: /skoda-cars/slavia/price-in-mumbai/
+            - generic [ref=e504]:
+              - generic "Volkswagen Virtus" [ref=e505]:
+                - img "Volkswagen Virtus" [ref=e507]
+              - generic [ref=e508]:
+                - link "Volkswagen Virtus" [ref=e509] [cursor=pointer]:
+                  - /url: /volkswagen-cars/virtus/
+                  - generic [ref=e510]: Volkswagen Virtus
+                - generic [ref=e512]:
+                  - text: Rs. 11.16 Lakh
+                  - generic [ref=e513]: onwards
+                - link "Check On Road Price" [ref=e514] [cursor=pointer]:
+                  - /url: /volkswagen-cars/virtus/price-in-mumbai/
+            - generic [ref=e520]:
+              - generic "Honda Elevate" [ref=e521]:
+                - img "Honda Elevate" [ref=e523]
+              - generic [ref=e524]:
+                - link "Honda Elevate" [ref=e525] [cursor=pointer]:
+                  - /url: /honda-cars/elevate/
+                  - generic [ref=e526]: Honda Elevate
+                - generic [ref=e528]:
+                  - text: Rs. 11.05 Lakh
+                  - generic [ref=e529]: onwards
+                - link "Check On Road Price" [ref=e530] [cursor=pointer]:
+                  - /url: /honda-cars/elevate/price-in-mumbai/
+          - img [ref=e532] [cursor=pointer]
+      - generic [ref=e534]:
+        - heading "All Brands" [level=2] [ref=e536]
+        - generic [ref=e538]:
+          - list [ref=e541]:
+            - listitem [ref=e542]:
+              - link "Maruti Suzuki Cars Maruti Suzuki" [ref=e544] [cursor=pointer]:
+                - /url: /maruti-suzuki-cars/
+                - img "Maruti Suzuki Cars" [ref=e547]
+                - generic [ref=e548]: Maruti Suzuki
+            - listitem [ref=e549]:
+              - link "Mahindra Cars Mahindra" [ref=e551] [cursor=pointer]:
+                - /url: /mahindra-cars/
+                - img "Mahindra Cars" [ref=e554]
+                - generic [ref=e555]: Mahindra
+            - listitem [ref=e556]:
+              - link "Tata Cars Tata" [ref=e558] [cursor=pointer]:
+                - /url: /tata-cars/
+                - img "Tata Cars" [ref=e561]
+                - generic [ref=e562]: Tata
+            - listitem [ref=e563]:
+              - link "Hyundai Cars Hyundai" [ref=e565] [cursor=pointer]:
+                - /url: /hyundai-cars/
+                - img "Hyundai Cars" [ref=e568]
+                - generic [ref=e569]: Hyundai
+            - listitem [ref=e570]:
+              - link "Toyota Cars Toyota" [ref=e572] [cursor=pointer]:
+                - /url: /toyota-cars/
+                - img "Toyota Cars" [ref=e575]
+                - generic [ref=e576]: Toyota
+            - listitem [ref=e577]:
+              - link "Kia Cars Kia" [ref=e579] [cursor=pointer]:
+                - /url: /kia-cars/
+                - img "Kia Cars" [ref=e582]
+                - generic [ref=e583]: Kia
+            - listitem [ref=e584]:
+              - link "Skoda Cars Skoda" [ref=e586] [cursor=pointer]:
+                - /url: /skoda-cars/
+                - img "Skoda Cars" [ref=e589]
+                - generic [ref=e590]: Skoda
+            - listitem [ref=e591]:
+              - link "BMW Cars BMW" [ref=e593] [cursor=pointer]:
+                - /url: /bmw-cars/
+                - img "BMW Cars" [ref=e596]
+                - generic [ref=e597]: BMW
+            - listitem [ref=e598]:
+              - link "Citroen Cars Citroen" [ref=e600] [cursor=pointer]:
+                - /url: /citroen-cars/
+                - img "Citroen Cars" [ref=e603]
+                - generic [ref=e604]: Citroen
+            - listitem [ref=e605]:
+              - link "Renault Cars Renault" [ref=e607] [cursor=pointer]:
+                - /url: /renault-cars/
+                - img "Renault Cars" [ref=e610]
+                - generic [ref=e611]: Renault
+            - listitem [ref=e612]:
+              - link "Land Rover Cars Land Rover" [ref=e614] [cursor=pointer]:
+                - /url: /land-rover-cars/
+                - img "Land Rover Cars" [ref=e617]
+                - generic [ref=e618]: Land Rover
+            - listitem [ref=e619]:
+              - link "MG Cars MG" [ref=e621] [cursor=pointer]:
+                - /url: /mg-cars/
+                - img "MG Cars" [ref=e624]
+                - generic [ref=e625]: MG
+          - button "[object Object]" [ref=e626] [cursor=pointer]:
+            - generic [ref=e627]: View More Brands
+      - generic [ref=e629]:
+        - heading "Find The Cars Of Your Choice" [level=2] [ref=e631]
+        - generic [ref=e633]:
+          - generic [ref=e634]:
+            - generic [ref=e635]: Budget
+            - generic [ref=e636]:
+              - link "Under 5 Lakh" [ref=e637] [cursor=pointer]:
+                - /url: /new/best-cars-under-5-lakh/
+                - generic [ref=e639]:
+                  - img [ref=e640]
+                  - generic [ref=e641]: Under 5 Lakh
+              - link "Under 10 Lakh" [ref=e642] [cursor=pointer]:
+                - /url: /new/best-cars-under-10-lakh/
+                - generic [ref=e644]:
+                  - img [ref=e645]
+                  - generic [ref=e646]: Under 10 Lakh
+              - link "Under 15 Lakh" [ref=e647] [cursor=pointer]:
+                - /url: /new/best-cars-under-15-lakh/
+                - generic [ref=e649]:
+                  - img [ref=e650]
+                  - generic [ref=e651]: Under 15 Lakh
+          - generic [ref=e652]:
+            - generic [ref=e653]: Body Type
+            - generic [ref=e654]:
+              - link "SUV" [ref=e655] [cursor=pointer]:
+                - /url: /new/best-suvs/
+                - generic [ref=e657]:
+                  - img [ref=e658]
+                  - generic [ref=e659]: SUV
+              - link "Hatchback" [ref=e660] [cursor=pointer]:
+                - /url: /new/best-hatchbacks/
+                - generic [ref=e662]:
+                  - img [ref=e663]
+                  - generic [ref=e664]: Hatchback
+              - link "Sedan" [ref=e665] [cursor=pointer]:
+                - /url: /new/sedan-cars/
+                - generic [ref=e667]:
+                  - img [ref=e668]
+                  - generic [ref=e669]: Sedan
+          - generic [ref=e670]:
+            - generic [ref=e671]: Fuel Type & Others
+            - generic [ref=e672]:
+              - link "Electric" [ref=e673] [cursor=pointer]:
+                - /url: /new/electric-cars/
+                - generic [ref=e675]:
+                  - img [ref=e676]
+                  - generic [ref=e677]: Electric
+              - link "Hybrid" [ref=e678] [cursor=pointer]:
+                - /url: /new/hybrid-cars/
+                - generic [ref=e680]:
+                  - img [ref=e681]
+                  - generic [ref=e682]: Hybrid
+              - link "CNG" [ref=e683] [cursor=pointer]:
+                - /url: /new/cng-cars/
+                - generic [ref=e685]:
+                  - img [ref=e686]
+                  - generic [ref=e687]: CNG
+              - link "7 Seater" [ref=e688] [cursor=pointer]:
+                - /url: /new/7-seater-cars/
+                - generic [ref=e690]:
+                  - img [ref=e691]
+                  - generic [ref=e692]: 7 Seater
+              - link "Automatic" [ref=e693] [cursor=pointer]:
+                - /url: /new/best-automatic-cars/
+                - generic [ref=e695]:
+                  - img [ref=e696]
+                  - generic [ref=e697]: Automatic
+        - link "View More Filters" [ref=e700] [cursor=pointer]:
+          - /url: ""
+          - generic [ref=e701]: View More Filters
+          - img [ref=e702]
+      - generic [ref=e703]:
+        - heading "Upcoming and Recently Launched Cars" [level=2] [ref=e705]
+        - generic [ref=e707]:
+          - list [ref=e710]:
+            - listitem [ref=e711]:
+              - generic [ref=e714] [cursor=pointer]: Upcoming Cars
+            - listitem [ref=e716]:
+              - generic [ref=e719] [cursor=pointer]: Just Launched Cars
+          - generic [ref=e722]:
+            - generic [ref=e723]:
+              - generic [ref=e726]:
+                - generic [ref=e732]:
+                  - generic "Hyundai New Venue" [ref=e733]:
+                    - img "Hyundai New Venue" [ref=e735]
+                  - generic [ref=e736]:
+                    - link "Hyundai New Venue" [ref=e737] [cursor=pointer]:
+                      - /url: /hyundai-cars/new-venue/
+                      - generic [ref=e738]: Hyundai New Venue
+                    - generic [ref=e740]: Rs. 7.90 - 14.00 Lakh
+                    - generic [ref=e741]: 4th Nov 2025
+                - generic [ref=e747]:
+                  - generic "Tata Sierra EV" [ref=e748]:
+                    - img "Tata Sierra EV" [ref=e750]
+                  - generic [ref=e751]:
+                    - link "Tata Sierra EV" [ref=e752] [cursor=pointer]:
+                      - /url: /tata-cars/sierra-ev/
+                      - generic [ref=e753]: Tata Sierra EV
+                    - generic [ref=e755]: Rs. 25.00 - 30.00 Lakh
+                    - generic [ref=e756]: 15th Nov 2025
+                - generic [ref=e762]:
+                  - generic "Tata Safari EV" [ref=e763]:
+                    - img "Tata Safari EV" [ref=e765]
+                  - generic [ref=e766]:
+                    - link "Tata Safari EV" [ref=e767] [cursor=pointer]:
+                      - /url: /tata-cars/safari-ev/
+                      - generic [ref=e768]: Tata Safari EV
+                    - generic [ref=e770]: Rs. 26.00 - 30.00 Lakh
+                    - generic [ref=e771]: Nov 2025 (Tentative)
+                - generic [ref=e777]:
+                  - generic "Hyundai New Venue N Line" [ref=e778]:
+                    - img "Hyundai New Venue N Line" [ref=e780]
+                  - generic [ref=e781]:
+                    - link "Hyundai New Venue N Line" [ref=e782] [cursor=pointer]:
+                      - /url: /hyundai-cars/new-venue-n-line/
+                      - generic [ref=e783]: Hyundai New Venue N Line
+                    - generic [ref=e785]: Rs. 11.29 - 13.23 Lakh
+                    - generic [ref=e786]: Dec 2025 (Tentative)
+                - generic [ref=e792]:
+                  - generic "Citroen eC3 Facelift" [ref=e793]:
+                    - img "Citroen eC3 Facelift" [ref=e795]
+                  - generic [ref=e796]:
+                    - link "Citroen eC3 Facelift" [ref=e797] [cursor=pointer]:
+                      - /url: /citroen-cars/ec3-facelift/
+                      - generic [ref=e798]: Citroen eC3 Facelift
+                    - generic [ref=e800]: Rs. 11.00 - 14.00 Lakh
+                    - generic [ref=e801]: Dec 2025 (Tentative)
+                - generic [ref=e807]:
+                  - generic "Nissan New MPV" [ref=e808]:
+                    - img "Nissan New MPV" [ref=e810]
+                  - generic [ref=e811]:
+                    - link "Nissan New MPV" [ref=e812] [cursor=pointer]:
+                      - /url: /nissan-cars/new-mpv/
+                      - generic [ref=e813]: Nissan New MPV
+                    - generic [ref=e815]: Rs. 6.00 - 9.00 Lakh
+                    - generic [ref=e816]: Dec 2025 (Tentative)
+                - generic [ref=e822]:
+                  - generic "Skoda Elroq" [ref=e823]:
+                    - img "Skoda Elroq" [ref=e825]
+                  - generic [ref=e826]:
+                    - link "Skoda Elroq" [ref=e827] [cursor=pointer]:
+                      - /url: /skoda-cars/elroq/
+                      - generic [ref=e828]: Skoda Elroq
+                    - generic [ref=e830]: Rs. 25.00 - 35.00 Lakh
+                    - generic [ref=e831]: Dec 2025 (Tentative)
+                - generic [ref=e837]:
+                  - generic "Maruti Suzuki e Vitara" [ref=e838]:
+                    - img "Maruti Suzuki e Vitara" [ref=e840]
+                  - generic [ref=e841]:
+                    - link "Maruti e Vitara" [ref=e842] [cursor=pointer]:
+                      - /url: /maruti-suzuki-cars/e-vitara/
+                      - generic [ref=e843]: Maruti e Vitara
+                    - generic [ref=e845]: Rs. 20.00 - 25.00 Lakh
+                    - generic [ref=e846]: Dec 2025
+                - generic [ref=e852]:
+                  - generic "Tata Sierra" [ref=e853]:
+                    - img "Tata Sierra" [ref=e855]
+                  - generic [ref=e856]:
+                    - link "Tata Sierra" [ref=e857] [cursor=pointer]:
+                      - /url: /tata-cars/sierra/
+                      - generic [ref=e858]: Tata Sierra
+                    - generic [ref=e860]: Rs. 20.00 - 25.00 Lakh
+                    - generic [ref=e861]: Dec 2025 (Tentative)
+              - img [ref=e863] [cursor=pointer]
+            - generic [ref=e864]: Showing Estimated Prices
+            - link "All Upcoming Cars" [ref=e866] [cursor=pointer]:
+              - /url: /upcoming-cars/
+              - generic [ref=e867]: All Upcoming Cars
+              - img [ref=e868]
+    - generic [ref=e869]:
+      - generic [ref=e871]:
+        - heading "Cars by Fuel Type" [level=2] [ref=e873]
+        - generic [ref=e875]:
+          - list [ref=e878]:
+            - listitem [ref=e879]:
+              - generic [ref=e882] [cursor=pointer]: Electric Cars
+            - listitem [ref=e884]:
+              - generic [ref=e887] [cursor=pointer]: Hybrid Cars
+            - listitem [ref=e888]:
+              - generic [ref=e891] [cursor=pointer]: CNG Cars
+          - generic [ref=e894]:
+            - generic [ref=e895]:
+              - generic [ref=e898]:
+                - generic [ref=e904]:
+                  - generic "Mahindra BE 6" [ref=e905]:
+                    - img "Mahindra BE 6" [ref=e907]
+                  - generic [ref=e908]:
+                    - link "Mahindra BE 6" [ref=e909] [cursor=pointer]:
+                      - /url: /mahindra-cars/be-6/
+                      - generic [ref=e910]: Mahindra BE 6
+                    - generic [ref=e912]: Rs. 18.90 - 28.54 Lakh
+                    - generic "View Price Breakup" [ref=e914] [cursor=pointer]
+                - generic [ref=e920]:
+                  - generic "Mahindra XEV 9e" [ref=e921]:
+                    - img "Mahindra XEV 9e" [ref=e923]
+                  - generic [ref=e924]:
+                    - link "Mahindra XEV 9e" [ref=e925] [cursor=pointer]:
+                      - /url: /mahindra-cars/xev-9e/
+                      - generic [ref=e926]: Mahindra XEV 9e
+                    - generic [ref=e928]: Rs. 21.90 - 31.25 Lakh
+                    - generic "View Price Breakup" [ref=e930] [cursor=pointer]
+                - generic [ref=e936]:
+                  - generic "Tata Harrier EV" [ref=e937]:
+                    - img "Tata Harrier EV" [ref=e939]
+                  - generic [ref=e940]:
+                    - link "Tata Harrier EV" [ref=e941] [cursor=pointer]:
+                      - /url: /tata-cars/harrier-ev/
+                      - generic [ref=e942]: Tata Harrier EV
+                    - generic [ref=e944]: Rs. 21.49 - 30.23 Lakh
+                    - generic "View Price Breakup" [ref=e946] [cursor=pointer]
+                - generic [ref=e952]:
+                  - generic "MG Windsor EV" [ref=e953]:
+                    - img "MG Windsor EV" [ref=e955]
+                  - generic [ref=e956]:
+                    - link "MG Windsor EV" [ref=e957] [cursor=pointer]:
+                      - /url: /mg-cars/windsor-ev/
+                      - generic [ref=e958]: MG Windsor EV
+                    - generic [ref=e960]: Rs. 12.00 - 15.85 Lakh
+                    - generic "View Price Breakup" [ref=e962] [cursor=pointer]
+                - generic [ref=e968]:
+                  - generic "Tata Punch EV" [ref=e969]:
+                    - img "Tata Punch EV" [ref=e971]
+                  - generic [ref=e972]:
+                    - link "Tata Punch EV" [ref=e973] [cursor=pointer]:
+                      - /url: /tata-cars/punch-ev/
+                      - generic [ref=e974]: Tata Punch EV
+                    - generic [ref=e976]: Rs. 9.99 - 14.44 Lakh
+                    - generic "View Price Breakup" [ref=e978] [cursor=pointer]
+                - generic [ref=e984]:
+                  - generic "Tata Nexon EV" [ref=e985]:
+                    - img "Tata Nexon EV" [ref=e987]
+                  - generic [ref=e988]:
+                    - link "Tata Nexon EV" [ref=e989] [cursor=pointer]:
+                      - /url: /tata-cars/nexon-ev/
+                      - generic [ref=e990]: Tata Nexon EV
+                    - generic [ref=e992]: Rs. 12.49 - 17.49 Lakh
+                    - generic "View Price Breakup" [ref=e994] [cursor=pointer]
+                - generic [ref=e1000]:
+                  - generic "MG Cyberster" [ref=e1001]:
+                    - img "MG Cyberster" [ref=e1003]
+                  - generic [ref=e1004]:
+                    - link "MG Cyberster" [ref=e1005] [cursor=pointer]:
+                      - /url: /mg-cars/cyberster/
+                      - generic [ref=e1006]: MG Cyberster
+                    - generic [ref=e1008]: Rs. 75.00 Lakh
+                    - generic "View Price Breakup" [ref=e1010] [cursor=pointer]
+                - generic [ref=e1016]:
+                  - generic "Tata Curvv EV" [ref=e1017]:
+                    - img "Tata Curvv EV" [ref=e1019]
+                  - generic [ref=e1020]:
+                    - link "Tata Curvv EV" [ref=e1021] [cursor=pointer]:
+                      - /url: /tata-cars/curvv-ev/
+                      - generic [ref=e1022]: Tata Curvv EV
+                    - generic [ref=e1024]: Rs. 17.49 - 22.24 Lakh
+                    - generic "View Price Breakup" [ref=e1026] [cursor=pointer]
+                - generic [ref=e1032]:
+                  - generic "Volvo EX30" [ref=e1033]:
+                    - img "Volvo EX30" [ref=e1035]
+                  - generic [ref=e1036]:
+                    - link "Volvo EX30" [ref=e1037] [cursor=pointer]:
+                      - /url: /volvo-cars/ex30/
+                      - generic [ref=e1038]: Volvo EX30
+                    - generic [ref=e1040]: Rs. 39.99 Lakh
+                    - generic "View Price Breakup" [ref=e1042] [cursor=pointer]
+              - img [ref=e1044] [cursor=pointer]
+            - generic [ref=e1046]:
+              - text: Showing Avg. Ex-Showroom Price, Select City
+              - img [ref=e1048] [cursor=pointer]
+            - link "All Electric Cars" [ref=e1051] [cursor=pointer]:
+              - /url: /new/electric-cars/
+              - generic [ref=e1052]: All Electric Cars
+              - img [ref=e1053]
+      - generic [ref=e1055]:
+        - heading "Compare Cars" [level=2] [ref=e1057]
+        - generic [ref=e1059]:
+          - generic [ref=e1062]:
+            - generic [ref=e1068]:
+              - link "Maruti Suzuki Victoris Maruti Victoris Rs. 10.50 Lakh onwards VS Maruti Suzuki Grand Vitara Maruti Grand Vitara Rs. 10.77 Lakh onwards" [ref=e1069] [cursor=pointer]:
+                - /url: /compare-cars/maruti-suzuki-victoris-vs-maruti-suzuki-grand-vitara/
+                - generic [ref=e1070]:
+                  - img "Maruti Suzuki Victoris" [ref=e1072]
+                  - generic [ref=e1073]:
+                    - generic [ref=e1074]:
+                      - generic [ref=e1075]: Maruti
+                      - generic [ref=e1076]: Victoris
+                    - generic [ref=e1077]:
+                      - generic [ref=e1078]: Rs. 10.50 Lakh
+                      - generic [ref=e1079]: onwards
+                - generic [ref=e1082]: VS
+                - generic [ref=e1084]:
+                  - img "Maruti Suzuki Grand Vitara" [ref=e1086]
+                  - generic [ref=e1087]:
+                    - generic [ref=e1088]:
+                      - generic [ref=e1089]: Maruti
+                      - generic [ref=e1090]: Grand Vitara
+                    - generic [ref=e1091]:
+                      - generic [ref=e1092]: Rs. 10.77 Lakh
+                      - generic [ref=e1093]: onwards
+              - link "Compare Now" [ref=e1095] [cursor=pointer]:
+                - /url: /compare-cars/maruti-suzuki-victoris-vs-maruti-suzuki-grand-vitara/
+                - generic [ref=e1096]: Compare Now
+            - generic [ref=e1102]:
+              - link "Tata Nexon Tata Nexon Rs. 7.32 Lakh onwards VS Mahindra XUV 3XO Mahindra XUV 3XO Rs. 7.28 Lakh onwards" [ref=e1103] [cursor=pointer]:
+                - /url: /compare-cars/mahindra-xuv-3xo-vs-tata-nexon/
+                - generic [ref=e1104]:
+                  - img "Tata Nexon" [ref=e1106]
+                  - generic [ref=e1107]:
+                    - generic [ref=e1108]:
+                      - generic [ref=e1109]: Tata
+                      - generic [ref=e1110]: Nexon
+                    - generic [ref=e1111]:
+                      - generic [ref=e1112]: Rs. 7.32 Lakh
+                      - generic [ref=e1113]: onwards
+                - generic [ref=e1116]: VS
+                - generic [ref=e1118]:
+                  - img "Mahindra XUV 3XO" [ref=e1120]
+                  - generic [ref=e1121]:
+                    - generic [ref=e1122]:
+                      - generic [ref=e1123]: Mahindra
+                      - generic [ref=e1124]: XUV 3XO
+                    - generic [ref=e1125]:
+                      - generic [ref=e1126]: Rs. 7.28 Lakh
+                      - generic [ref=e1127]: onwards
+              - link "Compare Now" [ref=e1129] [cursor=pointer]:
+                - /url: /compare-cars/mahindra-xuv-3xo-vs-tata-nexon/
+                - generic [ref=e1130]: Compare Now
+            - generic [ref=e1136]:
+              - link "Mahindra Bolero Mahindra Bolero Rs. 7.99 Lakh onwards VS Mahindra Bolero Neo Mahindra Bolero Neo Rs. 8.49 Lakh onwards" [ref=e1137] [cursor=pointer]:
+                - /url: /compare-cars/mahindra-bolero-neo-vs-mahindra-bolero/
+                - generic [ref=e1138]:
+                  - img "Mahindra Bolero" [ref=e1140]
+                  - generic [ref=e1141]:
+                    - generic [ref=e1142]:
+                      - generic [ref=e1143]: Mahindra
+                      - generic [ref=e1144]: Bolero
+                    - generic [ref=e1145]:
+                      - generic [ref=e1146]: Rs. 7.99 Lakh
+                      - generic [ref=e1147]: onwards
+                - generic [ref=e1150]: VS
+                - generic [ref=e1152]:
+                  - img "Mahindra Bolero Neo" [ref=e1154]
+                  - generic [ref=e1155]:
+                    - generic [ref=e1156]:
+                      - generic [ref=e1157]: Mahindra
+                      - generic [ref=e1158]: Bolero Neo
+                    - generic [ref=e1159]:
+                      - generic [ref=e1160]: Rs. 8.49 Lakh
+                      - generic [ref=e1161]: onwards
+              - link "Compare Now" [ref=e1163] [cursor=pointer]:
+                - /url: /compare-cars/mahindra-bolero-neo-vs-mahindra-bolero/
+                - generic [ref=e1164]: Compare Now
+            - generic [ref=e1170]:
+              - link "Hyundai Creta Hyundai Creta Rs. 10.73 Lakh onwards VS Kia Seltos Kia Seltos Rs. 10.79 Lakh onwards" [ref=e1171] [cursor=pointer]:
+                - /url: /compare-cars/kia-seltos-vs-hyundai-creta/
+                - generic [ref=e1172]:
+                  - img "Hyundai Creta" [ref=e1174]
+                  - generic [ref=e1175]:
+                    - generic [ref=e1176]:
+                      - generic [ref=e1177]: Hyundai
+                      - generic [ref=e1178]: Creta
+                    - generic [ref=e1179]:
+                      - generic [ref=e1180]: Rs. 10.73 Lakh
+                      - generic [ref=e1181]: onwards
+                - generic [ref=e1184]: VS
+                - generic [ref=e1186]:
+                  - img "Kia Seltos" [ref=e1188]
+                  - generic [ref=e1189]:
+                    - generic [ref=e1190]:
+                      - generic [ref=e1191]: Kia
+                      - generic [ref=e1192]: Seltos
+                    - generic [ref=e1193]:
+                      - generic [ref=e1194]: Rs. 10.79 Lakh
+                      - generic [ref=e1195]: onwards
+              - link "Compare Now" [ref=e1197] [cursor=pointer]:
+                - /url: /compare-cars/kia-seltos-vs-hyundai-creta/
+                - generic [ref=e1198]: Compare Now
+            - generic [ref=e1204]:
+              - link "Mahindra XUV 3XO Mahindra XUV 3XO Rs. 7.28 Lakh onwards VS Skoda Kylaq Skoda Kylaq Rs. 7.55 Lakh onwards" [ref=e1205] [cursor=pointer]:
+                - /url: /compare-cars/skoda-kylaq-vs-mahindra-xuv-3xo/
+                - generic [ref=e1206]:
+                  - img "Mahindra XUV 3XO" [ref=e1208]
+                  - generic [ref=e1209]:
+                    - generic [ref=e1210]:
+                      - generic [ref=e1211]: Mahindra
+                      - generic [ref=e1212]: XUV 3XO
+                    - generic [ref=e1213]:
+                      - generic [ref=e1214]: Rs. 7.28 Lakh
+                      - generic [ref=e1215]: onwards
+                - generic [ref=e1218]: VS
+                - generic [ref=e1220]:
+                  - img "Skoda Kylaq" [ref=e1222]
+                  - generic [ref=e1223]:
+                    - generic [ref=e1224]:
+                      - generic [ref=e1225]: Skoda
+                      - generic [ref=e1226]: Kylaq
+                    - generic [ref=e1227]:
+                      - generic [ref=e1228]: Rs. 7.55 Lakh
+                      - generic [ref=e1229]: onwards
+              - link "Compare Now" [ref=e1231] [cursor=pointer]:
+                - /url: /compare-cars/skoda-kylaq-vs-mahindra-xuv-3xo/
+                - generic [ref=e1232]: Compare Now
+            - generic [ref=e1238]:
+              - link "Mahindra Thar Mahindra Thar Rs. 9.99 Lakh onwards VS Mahindra Thar Roxx Mahindra Thar Roxx Rs. 12.25 Lakh onwards" [ref=e1239] [cursor=pointer]:
+                - /url: /compare-cars/mahindra-thar-vs-mahindra-thar-roxx/
+                - generic [ref=e1240]:
+                  - img "Mahindra Thar" [ref=e1242]
+                  - generic [ref=e1243]:
+                    - generic [ref=e1244]:
+                      - generic [ref=e1245]: Mahindra
+                      - generic [ref=e1246]: Thar
+                    - generic [ref=e1247]:
+                      - generic [ref=e1248]: Rs. 9.99 Lakh
+                      - generic [ref=e1249]: onwards
+                - generic [ref=e1252]: VS
+                - generic [ref=e1254]:
+                  - img "Mahindra Thar Roxx" [ref=e1256]
+                  - generic [ref=e1257]:
+                    - generic [ref=e1258]:
+                      - generic [ref=e1259]: Mahindra
+                      - generic [ref=e1260]: Thar Roxx
+                    - generic [ref=e1261]:
+                      - generic [ref=e1262]: Rs. 12.25 Lakh
+                      - generic [ref=e1263]: onwards
+              - link "Compare Now" [ref=e1265] [cursor=pointer]:
+                - /url: /compare-cars/mahindra-thar-vs-mahindra-thar-roxx/
+                - generic [ref=e1266]: Compare Now
+            - generic [ref=e1272]:
+              - link "Mahindra Scorpio N Mahindra Scorpio N Rs. 13.20 Lakh onwards VS Mahindra XUV700 Mahindra XUV700 Rs. 13.66 Lakh onwards" [ref=e1273] [cursor=pointer]:
+                - /url: /compare-cars/mahindra-xuv700-vs-mahindra-scorpio-n/
+                - generic [ref=e1274]:
+                  - img "Mahindra Scorpio N" [ref=e1276]
+                  - generic [ref=e1277]:
+                    - generic [ref=e1278]:
+                      - generic [ref=e1279]: Mahindra
+                      - generic [ref=e1280]: Scorpio N
+                    - generic [ref=e1281]:
+                      - generic [ref=e1282]: Rs. 13.20 Lakh
+                      - generic [ref=e1283]: onwards
+                - generic [ref=e1286]: VS
+                - generic [ref=e1288]:
+                  - img "Mahindra XUV700" [ref=e1290]
+                  - generic [ref=e1291]:
+                    - generic [ref=e1292]:
+                      - generic [ref=e1293]: Mahindra
+                      - generic [ref=e1294]: XUV700
+                    - generic [ref=e1295]:
+                      - generic [ref=e1296]: Rs. 13.66 Lakh
+                      - generic [ref=e1297]: onwards
+              - link "Compare Now" [ref=e1299] [cursor=pointer]:
+                - /url: /compare-cars/mahindra-xuv700-vs-mahindra-scorpio-n/
+                - generic [ref=e1300]: Compare Now
+            - generic [ref=e1306]:
+              - link "Tata Punch Tata Punch Rs. 5.50 Lakh onwards VS Tata Tiago Tata Tiago Rs. 4.57 Lakh onwards" [ref=e1307] [cursor=pointer]:
+                - /url: /compare-cars/tata-tiago-vs-tata-punch/
+                - generic [ref=e1308]:
+                  - img "Tata Punch" [ref=e1310]
+                  - generic [ref=e1311]:
+                    - generic [ref=e1312]:
+                      - generic [ref=e1313]: Tata
+                      - generic [ref=e1314]: Punch
+                    - generic [ref=e1315]:
+                      - generic [ref=e1316]: Rs. 5.50 Lakh
+                      - generic [ref=e1317]: onwards
+                - generic [ref=e1320]: VS
+                - generic [ref=e1322]:
+                  - img "Tata Tiago" [ref=e1324]
+                  - generic [ref=e1325]:
+                    - generic [ref=e1326]:
+                      - generic [ref=e1327]: Tata
+                      - generic [ref=e1328]: Tiago
+                    - generic [ref=e1329]:
+                      - generic [ref=e1330]: Rs. 4.57 Lakh
+                      - generic [ref=e1331]: onwards
+              - link "Compare Now" [ref=e1333] [cursor=pointer]:
+                - /url: /compare-cars/tata-tiago-vs-tata-punch/
+                - generic [ref=e1334]: Compare Now
+            - generic [ref=e1340]:
+              - link "Maruti Suzuki Swift Maruti Swift Rs. 5.79 Lakh onwards VS Maruti Suzuki Baleno Maruti Baleno Rs. 5.99 Lakh onwards" [ref=e1341] [cursor=pointer]:
+                - /url: /compare-cars/maruti-suzuki-swift-vs-maruti-suzuki-baleno/
+                - generic [ref=e1342]:
+                  - img "Maruti Suzuki Swift" [ref=e1344]
+                  - generic [ref=e1345]:
+                    - generic [ref=e1346]:
+                      - generic [ref=e1347]: Maruti
+                      - generic [ref=e1348]: Swift
+                    - generic [ref=e1349]:
+                      - generic [ref=e1350]: Rs. 5.79 Lakh
+                      - generic [ref=e1351]: onwards
+                - generic [ref=e1354]: VS
+                - generic [ref=e1356]:
+                  - img "Maruti Suzuki Baleno" [ref=e1358]
+                  - generic [ref=e1359]:
+                    - generic [ref=e1360]:
+                      - generic [ref=e1361]: Maruti
+                      - generic [ref=e1362]: Baleno
+                    - generic [ref=e1363]:
+                      - generic [ref=e1364]: Rs. 5.99 Lakh
+                      - generic [ref=e1365]: onwards
+              - link "Compare Now" [ref=e1367] [cursor=pointer]:
+                - /url: /compare-cars/maruti-suzuki-swift-vs-maruti-suzuki-baleno/
+                - generic [ref=e1368]: Compare Now
+          - img [ref=e1370] [cursor=pointer]
+        - link "Compare Cars of Your Choice" [ref=e1372] [cursor=pointer]:
+          - /url: /compare-cars/
+          - generic [ref=e1373]: Compare Cars of Your Choice
+          - img [ref=e1374]
+      - generic [ref=e1375]:
+        - heading "Used Cars By City" [level=2] [ref=e1377]
+        - generic [ref=e1379]:
+          - generic [ref=e1382]:
+            - generic [ref=e1386] [cursor=pointer]:
+              - generic [ref=e1387]:
+                - img "Used Cars in Delhi NCR" [ref=e1389]
+                - link "Delhi" [ref=e1390]:
+                  - /url: /used/delhi/
+              - generic [ref=e1391]:
+                - paragraph [ref=e1392]: 12,800+ Cars
+                - paragraph [ref=e1393]: From Rs. 40,000
+            - generic [ref=e1397] [cursor=pointer]:
+              - generic [ref=e1398]:
+                - img "Used Cars in Mumbai" [ref=e1400]
+                - link "Mumbai" [ref=e1401]:
+                  - /url: /used/mumbai/
+              - generic [ref=e1402]:
+                - paragraph [ref=e1403]: 10,400+ Cars
+                - paragraph [ref=e1404]: From Rs. 25,000
+            - generic [ref=e1408] [cursor=pointer]:
+              - generic [ref=e1409]:
+                - img "Used Cars in Bangalore" [ref=e1411]
+                - link "Bangalore" [ref=e1412]:
+                  - /url: /used/bangalore/
+              - generic [ref=e1413]:
+                - paragraph [ref=e1414]: 7,000+ Cars
+                - paragraph [ref=e1415]: From Rs. 30,000
+            - generic [ref=e1419] [cursor=pointer]:
+              - generic [ref=e1420]:
+                - img "Used Cars in Pune" [ref=e1422]
+                - link "Pune" [ref=e1423]:
+                  - /url: /used/pune/
+              - generic [ref=e1424]:
+                - paragraph [ref=e1425]: 6,100+ Cars
+                - paragraph [ref=e1426]: From Rs. 35,000
+            - generic [ref=e1430] [cursor=pointer]:
+              - generic [ref=e1431]:
+                - img "Used Cars in Hyderabad" [ref=e1433]
+                - link "Hyderabad" [ref=e1434]:
+                  - /url: /used/hyderabad/
+              - generic [ref=e1435]:
+                - paragraph [ref=e1436]: 6,200+ Cars
+                - paragraph [ref=e1437]: From Rs. 40,000
+            - generic [ref=e1441] [cursor=pointer]:
+              - generic [ref=e1442]:
+                - img "Used Cars in Ahmedabad" [ref=e1444]
+                - link "Ahmedabad" [ref=e1445]:
+                  - /url: /used/ahmedabad/
+              - generic [ref=e1446]:
+                - paragraph [ref=e1447]: 5,000+ Cars
+                - paragraph [ref=e1448]: From Rs. 35,000
+            - generic [ref=e1452] [cursor=pointer]:
+              - generic [ref=e1453]:
+                - img "Used Cars in Chennai" [ref=e1455]
+                - link "Chennai" [ref=e1456]:
+                  - /url: /used/chennai/
+              - generic [ref=e1457]:
+                - paragraph [ref=e1458]: 4,500+ Cars
+                - paragraph [ref=e1459]: From Rs. 40,000
+            - generic [ref=e1463] [cursor=pointer]:
+              - generic [ref=e1464]:
+                - img "Used Cars in Kolkata" [ref=e1466]
+                - link "Kolkata" [ref=e1467]:
+                  - /url: /used/kolkata/
+              - generic [ref=e1468]:
+                - paragraph [ref=e1469]: 2,600+ Cars
+                - paragraph [ref=e1470]: From Rs. 45,000
+            - generic [ref=e1474] [cursor=pointer]:
+              - generic [ref=e1475]:
+                - img "Used Cars in Lucknow" [ref=e1477]
+                - link "Lucknow" [ref=e1478]:
+                  - /url: /used/lucknow/
+              - generic [ref=e1479]:
+                - paragraph [ref=e1480]: 3,900+ Cars
+                - paragraph [ref=e1481]: From Rs. 30,000
+            - generic [ref=e1485] [cursor=pointer]:
+              - generic [ref=e1486]:
+                - img "Used Cars in Jaipur" [ref=e1488]
+                - link "Jaipur" [ref=e1489]:
+                  - /url: /used/jaipur/
+              - generic [ref=e1490]:
+                - paragraph [ref=e1491]: 3,000+ Cars
+                - paragraph [ref=e1492]: From Rs. 30,000
+            - generic [ref=e1496] [cursor=pointer]:
+              - generic [ref=e1497]:
+                - img "Used Cars in Gurgaon" [ref=e1499]
+                - link "Gurgaon" [ref=e1500]:
+                  - /url: /used/gurgaon/
+              - generic [ref=e1501]:
+                - paragraph [ref=e1502]: 6,100+ Cars
+                - paragraph [ref=e1503]: From Rs. 70,000
+            - generic [ref=e1507] [cursor=pointer]:
+              - generic [ref=e1508]:
+                - img "Used Cars in Kanpur" [ref=e1510]
+                - link "Kanpur" [ref=e1511]:
+                  - /url: /used/kanpur/
+              - generic [ref=e1512]:
+                - paragraph [ref=e1513]: 1,900+ Cars
+                - paragraph [ref=e1514]: From Rs. 50,000
+            - generic [ref=e1518] [cursor=pointer]:
+              - generic [ref=e1519]:
+                - img "Used Cars in Chandigarh" [ref=e1521]
+                - link "Chandigarh" [ref=e1522]:
+                  - /url: /used/chandigarh/
+              - generic [ref=e1523]:
+                - paragraph [ref=e1524]: 2,400+ Cars
+                - paragraph [ref=e1525]: From Rs. 40,000
+            - generic [ref=e1529] [cursor=pointer]:
+              - generic [ref=e1530]:
+                - img "Used Cars in Patna" [ref=e1532]
+                - link "Patna" [ref=e1533]:
+                  - /url: /used/patna/
+              - generic [ref=e1534]:
+                - paragraph [ref=e1535]: 1,200+ Cars
+                - paragraph [ref=e1536]: From Rs. 40,000
+            - generic [ref=e1540] [cursor=pointer]:
+              - generic [ref=e1541]:
+                - img "Used Cars in Ranchi" [ref=e1543]
+                - link "Ranchi" [ref=e1544]:
+                  - /url: /used/ranchi/
+              - generic [ref=e1545]:
+                - paragraph [ref=e1546]: 1,000+ Cars
+                - paragraph [ref=e1547]: From Rs. 40,000
+            - generic [ref=e1551] [cursor=pointer]:
+              - img [ref=e1553]
+              - paragraph [ref=e1554]: Could not find city you are looking for?
+              - link "Explore Cities" [ref=e1555]:
+                - /url: /used/
+          - img [ref=e1557] [cursor=pointer]
+      - generic [ref=e1558]:
+        - heading "Popular Used Cars in India" [level=2] [ref=e1560]
+        - generic [ref=e1562]:
+          - generic [ref=e1566]:
+            - generic [ref=e1570] [cursor=pointer]:
+              - img "Maruti Suzuki Swift" [ref=e1572]
+              - generic [ref=e1573]:
+                - link "Used Maruti Suzuki Swift" [ref=e1574]:
+                  - /url: /used/maruti-suzuki-swift/
+                - generic [ref=e1575]:
+                  - text: Rs. 49,500
+                  - generic [ref=e1576]: Onwards
+                - generic [ref=e1577]:
+                  - generic [ref=e1578]: "Explore in:"
+                  - generic [ref=e1579]:
+                    - generic "Used Maruti Suzuki Swift Cars in Delhi NCR" [ref=e1580]:
+                      - link "Delhi" [ref=e1581]:
+                        - /url: /used/delhi/maruti-suzuki-swift/
+                        - generic [ref=e1582]: Delhi
+                    - generic "Used Maruti Suzuki Swift Cars in Mumbai" [ref=e1583]:
+                      - link "Mumbai" [ref=e1584]:
+                        - /url: /used/mumbai/maruti-suzuki-swift/
+                        - generic [ref=e1585]: Mumbai
+                    - generic "Used Maruti Suzuki Swift Cars in Bangalore" [ref=e1586]:
+                      - link "Bangalore" [ref=e1587]:
+                        - /url: /used/bangalore/maruti-suzuki-swift/
+                        - generic [ref=e1588]: Bangalore
+            - generic [ref=e1592] [cursor=pointer]:
+              - img "Maruti Suzuki Wagon R" [ref=e1594]
+              - generic [ref=e1595]:
+                - link "Used Maruti Suzuki Wagon R" [ref=e1596]:
+                  - /url: /used/maruti-suzuki-wagon-r/
+                - generic [ref=e1597]:
+                  - text: Rs. 29,500
+                  - generic [ref=e1598]: Onwards
+                - generic [ref=e1599]:
+                  - generic [ref=e1600]: "Explore in:"
+                  - generic [ref=e1601]:
+                    - generic "Used Maruti Suzuki Wagon R Cars in Delhi NCR" [ref=e1602]:
+                      - link "Delhi" [ref=e1603]:
+                        - /url: /used/delhi/maruti-suzuki-wagon-r/
+                        - generic [ref=e1604]: Delhi
+                    - generic "Used Maruti Suzuki Wagon R Cars in Mumbai" [ref=e1605]:
+                      - link "Mumbai" [ref=e1606]:
+                        - /url: /used/mumbai/maruti-suzuki-wagon-r/
+                        - generic [ref=e1607]: Mumbai
+                    - generic "Used Maruti Suzuki Wagon R Cars in Bangalore" [ref=e1608]:
+                      - link "Bangalore" [ref=e1609]:
+                        - /url: /used/bangalore/maruti-suzuki-wagon-r/
+                        - generic [ref=e1610]: Bangalore
+            - generic [ref=e1614] [cursor=pointer]:
+              - img "Maruti Suzuki Baleno" [ref=e1616]
+              - generic [ref=e1617]:
+                - link "Used Maruti Suzuki Baleno" [ref=e1618]:
+                  - /url: /used/maruti-suzuki-baleno/
+                - generic [ref=e1619]:
+                  - text: Rs. 45,000
+                  - generic [ref=e1620]: Onwards
+                - generic [ref=e1621]:
+                  - generic [ref=e1622]: "Explore in:"
+                  - generic [ref=e1623]:
+                    - generic "Used Maruti Suzuki Baleno Cars in Delhi NCR" [ref=e1624]:
+                      - link "Delhi" [ref=e1625]:
+                        - /url: /used/delhi/maruti-suzuki-baleno/
+                        - generic [ref=e1626]: Delhi
+                    - generic "Used Maruti Suzuki Baleno Cars in Mumbai" [ref=e1627]:
+                      - link "Mumbai" [ref=e1628]:
+                        - /url: /used/mumbai/maruti-suzuki-baleno/
+                        - generic [ref=e1629]: Mumbai
+                    - generic "Used Maruti Suzuki Baleno Cars in Bangalore" [ref=e1630]:
+                      - link "Bangalore" [ref=e1631]:
+                        - /url: /used/bangalore/maruti-suzuki-baleno/
+                        - generic [ref=e1632]: Bangalore
+            - generic [ref=e1636] [cursor=pointer]:
+              - img "Maruti Suzuki DZire" [ref=e1638]
+              - generic [ref=e1639]:
+                - link "Used Maruti Suzuki DZire" [ref=e1640]:
+                  - /url: /used/maruti-suzuki-dzire/
+                - generic [ref=e1641]:
+                  - text: Rs. 1.5 Lakh
+                  - generic [ref=e1642]: Onwards
+                - generic [ref=e1643]:
+                  - generic [ref=e1644]: "Explore in:"
+                  - generic [ref=e1645]:
+                    - generic "Used Maruti Suzuki DZire Cars in Delhi NCR" [ref=e1646]:
+                      - link "Delhi" [ref=e1647]:
+                        - /url: /used/delhi/maruti-suzuki-dzire/
+                        - generic [ref=e1648]: Delhi
+                    - generic "Used Maruti Suzuki DZire Cars in Mumbai" [ref=e1649]:
+                      - link "Mumbai" [ref=e1650]:
+                        - /url: /used/mumbai/maruti-suzuki-dzire/
+                        - generic [ref=e1651]: Mumbai
+                    - generic "Used Maruti Suzuki DZire Cars in Bangalore" [ref=e1652]:
+                      - link "Bangalore" [ref=e1653]:
+                        - /url: /used/bangalore/maruti-suzuki-dzire/
+                        - generic [ref=e1654]: Bangalore
+            - generic [ref=e1658] [cursor=pointer]:
+              - img "Tata Nexon" [ref=e1660]
+              - generic [ref=e1661]:
+                - link "Used Tata Nexon" [ref=e1662]:
+                  - /url: /used/tata-nexon/
+                - generic [ref=e1663]:
+                  - text: Rs. 2 Lakh
+                  - generic [ref=e1664]: Onwards
+                - generic [ref=e1665]:
+                  - generic [ref=e1666]: "Explore in:"
+                  - generic [ref=e1667]:
+                    - generic "Used Tata Nexon Cars in Delhi NCR" [ref=e1668]:
+                      - link "Delhi" [ref=e1669]:
+                        - /url: /used/delhi/tata-nexon/
+                        - generic [ref=e1670]: Delhi
+                    - generic "Used Tata Nexon Cars in Mumbai" [ref=e1671]:
+                      - link "Mumbai" [ref=e1672]:
+                        - /url: /used/mumbai/tata-nexon/
+                        - generic [ref=e1673]: Mumbai
+                    - generic "Used Tata Nexon Cars in Bangalore" [ref=e1674]:
+                      - link "Bangalore" [ref=e1675]:
+                        - /url: /used/bangalore/tata-nexon/
+                        - generic [ref=e1676]: Bangalore
+          - button "View More Used Cars" [ref=e1677] [cursor=pointer]:
+            - text: View More Used Cars
+            - img [ref=e1678]
+      - generic [ref=e1680]:
+        - heading "Latest Car Updates" [level=2] [ref=e1682]
+        - generic [ref=e1684]:
+          - list [ref=e1687]:
+            - listitem [ref=e1688]:
+              - generic [ref=e1690] [cursor=pointer]: Car News
+            - listitem [ref=e1692]:
+              - generic [ref=e1694] [cursor=pointer]: Expert Reviews
+            - listitem [ref=e1695]:
+              - generic [ref=e1697] [cursor=pointer]: Videos
+          - generic [ref=e1701]:
+            - generic [ref=e1702]:
+              - generic [ref=e1705]:
+                - link "Maruti Suzuki Nexa Festive Offers Announced Maruti Suzuki Nexa Festive Offers Announced By Haji Chakralwale 18 Oct 2025 Maruti Suzuki is celebrating the festive season by offering savings of up to Rs. 1.4 lakh on its Nexa range." [ref=e1709] [cursor=pointer]:
+                  - /url: /news/maruti-suzuki-nexa-festive-offers-announced/
+                  - img "Maruti Suzuki Nexa Festive Offers Announced" [ref=e1711]
+                  - generic [ref=e1712]: Maruti Suzuki Nexa Festive Offers Announced
+                  - paragraph [ref=e1713]:
+                    - text: By
+                    - generic [ref=e1714]: Haji Chakralwale
+                    - text: 18 Oct 2025
+                  - generic [ref=e1715]: Maruti Suzuki is celebrating the festive season by offering savings of up to Rs. 1.4 lakh on its Nexa range.
+                - link "Hyundai India's Compact Electric SUV to Get 2 Battery Pack Options Hyundai India's Compact Electric SUV to Get 2 Battery Pack Options By Sagar Bhanushali 18 Oct 2025 Hyundai India has announced plans to launch its first dedicated, localised EV for the Indian market. The upcoming model will be a compact SUV." [ref=e1719] [cursor=pointer]:
+                  - /url: /news/hyundai-indias-compact-electric-suv-to-get-2-battery-pack-options/
+                  - img "Hyundai India's Compact Electric SUV to Get 2 Battery Pack Options" [ref=e1721]
+                  - generic [ref=e1722]: Hyundai India's Compact Electric SUV to Get 2 Battery Pack Options
+                  - paragraph [ref=e1723]:
+                    - text: By
+                    - generic [ref=e1724]: Sagar Bhanushali
+                    - text: 18 Oct 2025
+                  - generic [ref=e1725]: Hyundai India has announced plans to launch its first dedicated, localised EV for the Indian market. The upcoming model will be a compact SUV.
+                - 'link "Festive Discounts on Tata Cars: Benefits up to Rs. 1.54 lakh this Diwali Festive Discounts on Tata Cars: Benefits up to Rs. 1.54 lakh this Diwali By Jay Shah 18 Oct 2025 It’s the onset of the festive season, and if you have been waiting to bring home a new car, this might just be the best time. If your choice points toward a Tata, we have got you covered with all the ongoing festive discount offers." [ref=e1729] [cursor=pointer]':
+                  - /url: /news/festive-discounts-on-tata-cars-benefits-up-to-rs-154-lakh-this-diwali/
+                  - 'img "Festive Discounts on Tata Cars: Benefits up to Rs. 1.54 lakh this Diwali" [ref=e1731]'
+                  - generic [ref=e1732]: "Festive Discounts on Tata Cars: Benefits up to Rs. 1.54 lakh this Diwali"
+                  - paragraph [ref=e1733]:
+                    - text: By
+                    - generic [ref=e1734]: Jay Shah
+                    - text: 18 Oct 2025
+                  - generic [ref=e1735]: It’s the onset of the festive season, and if you have been waiting to bring home a new car, this might just be the best time. If your choice points toward a Tata, we have got you covered with all the ongoing festive discount offers.
+                - 'link "Kia Cars Get up to Rs. 2.26 Lakh Festive Discount: Region-wise Breakdown Kia Cars Get up to Rs. 2.26 Lakh Festive Discount: Region-wise Breakdown By Dwij Bhandut 17 Oct 2025 The Syros is heavily discounted." [ref=e1739] [cursor=pointer]':
+                  - /url: /news/kia-cars-get-up-to-rs-226-lakh-festive-discount-region-wise-breakdown/
+                  - 'img "Kia Cars Get up to Rs. 2.26 Lakh Festive Discount: Region-wise Breakdown" [ref=e1741]'
+                  - generic [ref=e1742]: "Kia Cars Get up to Rs. 2.26 Lakh Festive Discount: Region-wise Breakdown"
+                  - paragraph [ref=e1743]:
+                    - text: By
+                    - generic [ref=e1744]: Dwij Bhandut
+                    - text: 17 Oct 2025
+                  - generic [ref=e1745]: The Syros is heavily discounted.
+                - link "Tata Nexon Red Dark range launched in India Tata Nexon Red Dark range launched in India By Desirazu Venkat 17 Oct 2025 Red dark range is available in petrol, diesel, CNG and electric" [ref=e1749] [cursor=pointer]:
+                  - /url: /news/tata-nexon-red-dark-range-launched-in-india/
+                  - img "Tata Nexon Red Dark range launched in India" [ref=e1751]
+                  - generic [ref=e1752]: Tata Nexon Red Dark range launched in India
+                  - paragraph [ref=e1753]:
+                    - text: By
+                    - generic [ref=e1754]: Desirazu Venkat
+                    - text: 17 Oct 2025
+                  - generic [ref=e1755]: Red dark range is available in petrol, diesel, CNG and electric
+              - img [ref=e1757] [cursor=pointer]
+            - link "All News" [ref=e1759] [cursor=pointer]:
+              - /url: /news/
+              - generic [ref=e1760]: All News
+              - img [ref=e1761]
+  - generic [ref=e1763] [cursor=pointer]:
+    - generic [ref=e1764]: Buying a New Car?
+    - generic [ref=e1765]: Leave a missed call
+    - generic [ref=e1766]: "08068441441"
+    - generic [ref=e1767]: (Toll free)
+    - img [ref=e1769]
+  - contentinfo [ref=e1772]:
+    - generic [ref=e1773]:
+      - generic [ref=e1774]:
+        - generic [ref=e1776]:
+          - text: Language:English
+          - link "हिंदी" [ref=e1777] [cursor=pointer]:
+            - /url: /hi/
+        - generic [ref=e1778]:
+          - link "About Us" [ref=e1780] [cursor=pointer]:
+            - /url: /about-us/
+          - link "Careers" [ref=e1782] [cursor=pointer]:
+            - /url: /career/
+          - link "Terms & Conditions" [ref=e1784] [cursor=pointer]:
+            - /url: /used/sell/terms/
+          - link "Advertise" [ref=e1786] [cursor=pointer]:
+            - /url: /contactus/
+      - generic [ref=e1788]:
+        - generic [ref=e1789]:
+          - paragraph [ref=e1790]: Connect with us
+          - generic [ref=e1791]:
+            - link "Facebook" [ref=e1792] [cursor=pointer]:
+              - /url: https://www.facebook.com/CarWale/
+              - img [ref=e1793]
+            - link "Twitter" [ref=e1794] [cursor=pointer]:
+              - /url: https://twitter.com/carwale/
+              - img [ref=e1795]
+            - link "YouTube" [ref=e1796] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/CARWALE/featured
+              - img [ref=e1797]
+            - link "LinkedIn" [ref=e1798] [cursor=pointer]:
+              - /url: https://in.linkedin.com/company/automotive-exchange-private-limited-carwale-com-
+              - img [ref=e1799]
+            - link "Instagram" [ref=e1800] [cursor=pointer]:
+              - /url: https://www.instagram.com/carwaleindia/?hl=en
+              - img [ref=e1801]
+        - generic [ref=e1802]:
+          - paragraph [ref=e1803]: Download Mobile App
+          - list [ref=e1804]:
+            - listitem [ref=e1805]:
+              - link "CarWale Android App Download CarWale iOS App" [ref=e1806] [cursor=pointer]:
+                - /url: https://apps.apple.com/in/app/carwale-buy-new-used-cars/id910137745
+                - text: CarWale Android App
+                - img "Download CarWale iOS App" [ref=e1808]
+            - listitem [ref=e1809]:
+              - link "CarWale Android App Download CarWale Android App" [ref=e1810] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=com.carwale&referrer=utm_source%3DCarWaleMsite%26utm_medium%3DFooter%26utm_campaign=CarWale%2520MobilesiteFooter
+                - text: CarWale Android App
+                - img "Download CarWale Android App" [ref=e1812]
+    - generic [ref=e1813]:
+      - img [ref=e1814]
+      - list [ref=e1817]:
+        - listitem [ref=e1818]:
+          - generic [ref=e1819]: CarWale
+        - listitem [ref=e1820]:
+          - link "BikeWale" [ref=e1821] [cursor=pointer]:
+            - /url: https://www.bikewale.com/
+        - listitem [ref=e1822]:
+          - link "CarTrade" [ref=e1823] [cursor=pointer]:
+            - /url: https://www.cartrade.com/
+        - listitem [ref=e1824]:
+          - link "Mobility Outlook" [ref=e1825] [cursor=pointer]:
+            - /url: https://www.mobilityoutlook.com/
+        - listitem [ref=e1826]:
+          - link "OLX" [ref=e1827] [cursor=pointer]:
+            - /url: https://www.olx.in/
+        - listitem [ref=e1828]:
+          - generic [ref=e1829]: abSure
+    - generic [ref=e1831]:
+      - paragraph [ref=e1832]: ©CarTrade Tech.
+      - generic [ref=e1833]:
+        - link "Visitor Agreement" [ref=e1834] [cursor=pointer]:
+          - /url: /visitor-agreement/
+        - text: "&"
+        - link "Privacy Policy" [ref=e1835] [cursor=pointer]:
+          - /url: /privacy-policy/
+  - generic [ref=e1836]:
+    - generic [ref=e1837]:
+      - generic [ref=e1838]:
+        - paragraph [ref=e1839]: Login to CarWale
+        - paragraph [ref=e1840]: Login to CarWale for a more personalised experience
+      - button "Close Popup" [ref=e1841] [cursor=pointer]:
+        - img [ref=e1842]
+    - generic [ref=e1844]:
+      - generic [ref=e1845]:
+        - generic [ref=e1848]:
+          - generic: Contact Number*
+          - generic [ref=e1849]: "+91"
+          - textbox "Input field" [ref=e1850]
+          - group "Contact Number*"
+        - button "Get OTP" [ref=e1851] [cursor=pointer]
+      - generic [ref=e1854]: Or Continue with
+      - generic [ref=e1857] [cursor=pointer]:
+        - img "Whatsapp" [ref=e1860]
+        - generic [ref=e1861]: Whatsapp
+```
