@@ -54,4 +54,9 @@ async hoverElement(locator: string | Locator): Promise<void> {
   byRole(role: Parameters<Page['getByRole']>[0], name?: string): Locator {
     return this.page.getByRole(role as any, name ? { name } : undefined);
   }
+  /** Get Text from a menu or list */
+  async getListOfTexts(locator: string | Locator): Promise<void>{
+         const txtList = typeOf locator == 'string' ? this.page.locator(locator) : locator;
+         await txtList.allInnerTexts();
+         }
 }

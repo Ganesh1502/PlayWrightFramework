@@ -11,6 +11,7 @@ const language: string = '//*[@id="root"]/div[1]/header/div/div[2]/div[3]'; // f
 const login: string = '//*[@id="root"]/div[1]/header/div/div[2]/div[4]';
 const tollFreeClose: string = '//*[@id="root"]/div[3]/div/div[5]';
 const continueLanguage: string = '//span[contains(text(), "Continue in English")]';
+const newCarMenuList: String = '//div[contains(text(),'NEW CARS')]/following-sibling::div//ul//li';
 
 // Locators under New Cars Tab
 const newCarLaunches: string = "text=New Launches";
@@ -25,7 +26,10 @@ async clickNewCarLaunches(): Promise<void>{
     }
 
 async getElements(): Promise<void>{
-   const elms =  await this.page.locator()
+   const elms =  await this.page.locator();
    }
+
+async getNewCarMenuTexts(): Promise<void>{
+    }
 
 }
