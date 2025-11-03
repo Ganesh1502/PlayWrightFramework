@@ -1,6 +1,6 @@
 // src/pages/BasePage.ts
 import type { Page, Locator } from '@playwright/test';
-
+import { readExpectedTextsFromCSV } from '../utils/csv-reader';
 export class BasePage {
   constructor(protected readonly page: Page) {}
 
@@ -26,7 +26,7 @@ export class BasePage {
     const select = this.page.getByLabel(label);
     // Tries value first; if not found, tries label text
     await select.selectOption({ label: optionValueOrLabel }).catch(async () => {
-      await select.selectOption(optionValueOrLabel);
+        await select.selectOption(optionValueOrLabel);
     });
   }
 
@@ -55,8 +55,30 @@ async hoverElement(locator: string | Locator): Promise<void> {
     return this.page.getByRole(role as any, name ? { name } : undefined);
   }
   /** Get Text from a menu or list */
-  async getListOfTexts(locator: string | Locator): Promise<void>{
-         const txtList = typeOf locator == 'string' ? this.page.locator(locator) : locator;
-         await txtList.allInnerTexts();
+  async getListOfTexts(locator: string | Locator): Promise<string[]>{
+         const txtList = typeof locator == 'string' ? this.page.locator(locator) : locator;
+         return await txtList.allInnerTexts();
          }
+
+
+async validateTexts(locator: string | Locator, expected: string[] | string): Promise<void> {
+        const actualTexts = await this.getListOfTexts(locator);
+        const expectedTexts = Array.isArray(expected) ? expected : [expected];
+
+        const missing = expectedTexts.filter(text => !actualTexts.includes(text));
+        const unexpected = actualTexts.filter(text => !expectedTexts.includes(text));
+
+        if (missing.length || unexpected.length) {
+            console.log("Missing values from UI:", missing);
+            console.log("Unexpected values in UI:", unexpected);
+            throw new Error("UI validation failed. See console for details.");
+        }
+    }
+
+    async validateTextsFromCSV(locator: string | Locator, dirname: string, filename: string): Promise<void> {
+        const expectedTexts = await readExpectedTextsFromCSV(dirname, filename);
+        await this.validateTexts(locator, expectedTexts);
+    }
+
+
 }

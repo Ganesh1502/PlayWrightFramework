@@ -18,6 +18,7 @@
   },
   "dependencies": {
     "@cucumber/pretty-formatter": "^2.3.0",
-    "chai": "^6.2.0"
+    "chai": "^6.2.0",
+    "papaparse": "^5.5.3"
   }
 }
