@@ -6,7 +6,7 @@ test('Navigate to New Launches page and verify the title', async ({page})=>{
     await page.goto('/');
     await homePage.hoverNewCars();
     await page.waitForTimeout(1000);
- await homePage.validateNewCarMenuTexts();
+    await homePage.validateNewCarMenuTexts();
     await page.waitForTimeout(3000);
     await homePage.clickNewCarLaunches();
     await page.waitForTimeout(3000);

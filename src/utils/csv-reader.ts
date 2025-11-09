@@ -1,5 +1,5 @@
-import fs from 'fs';
-import path from 'path';
+import * as fs from 'fs';
+import * as path from 'path';
 import Papa from 'papaparse';
 
 /**
@@ -18,4 +18,31 @@ export async function readExpectedTextsFromCSV(dirname: string, filename: string
     });
 
     return parsed.data.map(row => row['Expected Menu Text'].trim());
+}
+
+/**
+ * Store in key value pairs. retrieve by key.
+ * @param dirname 
+ * @param filename 
+ * @param searchKey 
+ * @returns 
+ */
+export async function readValueByKey(dirname: string, filename: string, searchKey: string): Promise<string | null> {
+    const filePath = path.resolve(dirname, filename);
+    const fileContent = fs.readFileSync(filePath, 'utf8');
+
+    const parsed = Papa.parse<string[]>(fileContent, {
+        header: false,          // No headers, treat all rows as arrays
+        skipEmptyLines: true,
+    });
+
+    for (const row of parsed.data) {
+        const key = row[0];     // First column
+        const value = row[1];   // Second column
+        if (key && value && key.trim() === searchKey.trim()) {
+            return value.trim(); // Return the matching value
+        }
+    }
+
+    return null;
 }

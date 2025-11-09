@@ -21,22 +21,23 @@ export class HomePageActions extends BasePage {
     async hoverNewCars(): Promise<void> {
         await this.hoverElement(newCars);
     }
-async clickNewCarLaunches(): Promise<void>{
-   await this.page.locator(newCarLaunches).click();
+    async clickNewCarLaunches(): Promise<void> {
+        await this.page.locator(newCarLaunches).click();
     }
 
-async getElements(): Promise<void>{
-   const elms =  await this.page.locator();
-   }
+    async getElements(): Promise<void> {
+        const elms = await this.page.locator(newCarMenuList);
+    }
 
-   async getElementList(): Promise<void>{
-       const elems = await this.page.locator(newCarMenuList).allInnerTexts();
-     for(const txt of elems){
-         console.log("defined now " + txt);}
-       }
+    async getElementList(): Promise<void> {
+        const elems = await this.page.locator(newCarMenuList).allInnerTexts();
+        for (const txt of elems) {
+            console.log("defined now " + txt);
+        }
+    }
 
-async validateNewCarMenuTexts(): Promise<void>{
-     await this.validateTextsFromCSV(newCarMenuList, 'resources', 'expected_texts.csv');
+    async validateNewCarMenuTexts(): Promise<void> {
+        await this.validateTextsFromCSV(newCarMenuList, 'resources', 'expected_texts.csv');
     }
 
 }
